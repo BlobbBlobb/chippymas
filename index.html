@@ -98,7 +98,19 @@ h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;margin:0;letter-spacing:-.01
 const YEAR  = 2026;                 // doors open on Dec 1..24 of this year (local time)
 const TITLE = "Advent Calendar";
 /* Paste exported content here, e.g. {"1":"Hello!\nhttps://example.com/pic.jpg","2":"..."} */
-const CONTENT = {};
+const CONTENT = {
+ "1": "Ho Ho Ho Chippy! \nBeanie wishes you a good start into the festive season and what better way to do so as giving you an interpretive Christmas dance.",
+ "2": "2 is 1's little brother \nSo for the little brother you get a little choice. \nPick your favourite restaurant out of Subway, Tacobell and Chipotle and we will recreate it at home together. \nFun !",
+ "3": "Today you get a song: https://open.spotify.com/track/2L9QLAhrvtP4EYg1lY0Tnw?si=cX8iTkt8SRKbV_C6uTgNqw&utm_source=copy-link",
+ "4": "Lets sit down for a joke: \n\n\nTwo peanuts walk down the street. One was salted",
+ "5": "CHEESECAKE FACTORY WHOOOOOOHOOOOOOOO",
+ "6": "Happy St Nicolaus Day! \n\nSince you did not put a boot in front of the door, there will be no present. ",
+ "7": "A coupon: \n\n15 min complementary foot massage",
+ "8": "Cookie time. \n\nLets make Christmas cookies together\n\nyayyyyy ",
+ "9": "Nine, swine. OINK!!!\n\nWalk down memory lane: \n\nMy first active memory of an intimate hug with you was when we shared our deepest fear of loosing a loved one, how we each went through the process, how we coped and moved on. \nafterwards we shared a big hug and understanding and compassion for the other person",
+ "10": "It's Nebraska time. \n\njoin the watchparty for some NCAA volleyball on the couch",
+ "11": "since the last  joke was not funny, today I present you one of the greatest comedians of all time: me. \n\nno, its Norm McDonald: \n\n\nA guy meets his new neighbor and asks what he does for a living.\n\nThe neighbor says, \"I'm a professor of logic at the university.\"\n\nThe guy says, \"Logic? What the hell is that?\"\n\nThe professor says, \"It's hard to explain, so I'll give you an example. Do you own a doghouse?\"\n\n\"Yeah, I do.\"\n\n\"Well, then you probably have a dog.\"\n\n\"Yeah.\"\n\n\"And if you have a dog, you're probably married with kids.\"\n\n\"Yeah.\"\n\n\"So then you're a heterosexual man.\"\n\n\"Yeah, I am.\"\n\n\"You see? That's logic. From the simple fact that you own a doghouse, I was able to determine that you're a heterosexual man.\"\n\nLater, the guy runs into a friend and tells him, \"I met my new neighbor today. He's a professor of logic!\"\n\nHis friend says, \"What's logic?\"\n\nThe guy says, \"I'll show you. Do you own a doghouse?\"\n\n\"No.\"\n\n\"Oh, so you are one of them gays!\""
+};
 
 /* ---- Core rule: a door is openable only if its date has started ---- */
 function isUnlocked(day, now = new Date()) { return now >= new Date(YEAR, 11, day, 0, 0, 0); }
